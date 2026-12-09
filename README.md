@@ -1,2 +1,2 @@
-# NexDocs
-NexDocs is a documentation website for developers, that includes a multi-page documentation system, categorized sidebar navigation, code snippets, API reference tables, interactive CSS tabs, disclosure widgets and a table of contents.
+<h1 align="center">AeroDocs</h1>
+<p align="center">Aerospace knowledge and technical documentation website built with HTML5 and CSS3 only.
